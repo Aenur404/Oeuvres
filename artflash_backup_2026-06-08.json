@@ -1,91 +1,92 @@
 [
   {
     "id": 1,
-    "auteur": "Marcel Duchamp",
-    "titre": "Fontaine",
-    "date": "1917",
-    "dimensions": "60 x 36 x 48 cm",
-    "materiaux": "Porcelaine, peinture",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Duchamp_Fountain.jpg",
-    "epoque": "Moderne",
-    "theme": "L'objet, sa matérialité et son statut",
+    "auteur": "Francis Bacon",
+    "titre": "Étude d'après le portrait du pape Innocent X par Velázquez",
+    "date": "1953",
+    "dimensions": "153 x 118 cm",
+    "materiaux": "Huile sur toile",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Francis_Bacon_Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg/400px-Francis_Bacon_Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
+    "epoque": "Art Moderne",
+    "theme": "L'écart expressif et la représentation",
     "questionnement": [
-      "Lycée : L'œuvre, l'artiste et le spectateur"
+      "Lycée : L'autonomie du langage plastique"
     ],
     "mouvement": [
-      "Dadaïsme"
+      "Expressionnisme figuratif"
     ],
     "notions": [
-      "Ready-made",
-      "Statut de l'œuvre",
-      "Contextualisation"
+      "Déformation",
+      "Mimèsis",
+      "Cadrage"
     ],
-    "description_plastique": "Urinoir en porcelaine blanche standard, retourné, signé 'R. Mutt'. L'objet est dépouillé de sa fonction première par le geste de rotation.",
-    "description_semantique": "Remise en cause du geste créateur. L'art ne réside plus dans la 'facture' mais dans le choix et le déplacement conceptuel.",
-    "citation": "L'art est ce que nous appelons art.",
-    "citation_auteur": "Marcel Duchamp",
-    "bibliographie": "Thierry de Duve, 'Au nom de l'art : pour une archéologie de la modernité'",
-    "problematique_concours": "En quoi le déplacement de l'objet quotidien vers l'espace muséal opère-t-il une mutation ontologique de l'œuvre d'art ?",
+    "description_plastique": "La structure verticale des lignes évoque une cage ; la figure est soumise à un traitement pictural par le frottis et l'étalement, gommant les traits faciaux pour une abstraction du cri.",
+    "description_semantique": "Bacon utilise l'écart pour désacraliser l'icône classique, transformant la dignité du pouvoir en une présence physique angoissée et décharnée.",
+    "citation": "La peinture est la tentative de redonner une image à sa présence.",
+    "citation_auteur": "Francis Bacon",
+    "bibliographie": "Gilles Deleuze, Francis Bacon : Logique de la sensation",
+    "problematique_concours": "En quoi l'écart expressif chez Bacon constitue-t-il une réactivation critique de l'héritage classique ?",
     "_custom": true,
     "_edited": true
   },
   {
     "id": 2,
-    "auteur": "Arman",
-    "titre": "Long Term Parking",
-    "date": "1982",
-    "dimensions": "19,5 m de haut",
-    "materiaux": "Béton, 60 voitures",
+    "auteur": "Marlene Dumas",
+    "titre": "The Painter",
+    "date": "1994",
+    "dimensions": "130 x 110 cm",
+    "materiaux": "Huile sur toile",
     "image_url": "",
-    "epoque": "Contemporain",
-    "theme": "L'objet, sa matérialité et son statut",
+    "epoque": "Art Contemporain",
+    "theme": "L'écart expressif et la représentation",
     "questionnement": [
-      "Cycle 4 : La matérialité de l'œuvre"
+      "Cycle 4 : La ressemblance"
     ],
     "mouvement": [
-      "Nouveau Réalisme"
+      "Figuration contemporaine"
     ],
     "notions": [
-      "Accumulation",
-      "Rebut",
-      "Sculpture d'assemblage"
+      "Stylisation",
+      "Subjectivité",
+      "Fiction vs Observation"
     ],
-    "description_plastique": "Tour de béton enfermant une accumulation verticale de véhicules automobiles, créant un monolithe aux strates hétérogènes.",
-    "description_semantique": "Mise en évidence de la société de consommation. L'objet industriel devient fossile contemporain, figé dans une temporalité géologique.",
-    "citation": "L'objet est le témoin d'une époque.",
-    "citation_auteur": "Arman",
-    "bibliographie": "Pierre Restany, 'Les Nouveaux Réalistes'",
-    "problematique_concours": "Comment l'accumulation de rebuts industriels transforme-t-elle la perception du temps et de la pérennité dans la sculpture contemporaine ?",
+    "description_plastique": "Usage d'une palette restreinte, touches fluides et transparentes, corps aux membres étirés, presque évanescents, focalisation sur la texture de la peau.",
+    "description_semantique": "Dumas déplace la question de la ressemblance vers celle de la mémoire et du trauma. La déformation expressive sert ici à révéler la vulnérabilité du sujet.",
+    "citation": "Je ne peins pas des gens, je peins des images de gens.",
+    "citation_auteur": "Marlene Dumas",
+    "bibliographie": "Daniel Arasse, On n'y voit rien",
+    "problematique_concours": "Comment la stylisation du corps chez Dumas permet-elle d'interroger la tension entre fiction et réalité psychique ?",
     "_custom": true,
     "_edited": true
   },
   {
     "id": 3,
-    "auteur": "Vik Muniz",
-    "titre": "Wasteland (série)",
-    "date": "2008",
-    "dimensions": "Variables",
-    "materiaux": "Photographie numérique de compositions en déchets",
+    "auteur": "Bill Viola",
+    "titre": "The Quintet of the Silent",
+    "date": "2000",
+    "dimensions": "Vidéo haute définition, durée 15:20",
+    "materiaux": "Installation vidéo",
     "image_url": "",
-    "epoque": "Contemporain",
-    "theme": "L'objet, sa matérialité et son statut",
+    "epoque": "Art Contemporain",
+    "theme": "L'écart expressif et la représentation",
     "questionnement": [
-      "Lycée : La matérialité de l'œuvre et la place de l'image numérique"
+      "Cycle 4 : La narration visuelle et le temps",
+      "Lycée : La relation au spectateur"
     ],
     "mouvement": [
-      "Art social, Appropriationnisme"
+      "Art Vidéo"
     ],
     "notions": [
-      "Image numérique",
-      "Transformation du quotidien",
-      "Anamorphose"
+      "Temporalité",
+      "Point de vue",
+      "Déformation (ralenti)"
     ],
-    "description_plastique": "Compositions au sol utilisant des matériaux récupérés, photographiées en plongée totale. L'image finale est le résultat d'un assemblage réel transformé en image médiée.",
-    "description_semantique": "Interrogation sur la valeur du déchet et la médiation de l'image photographique. Le réel (rebut) devient simulacre (image d'art).",
-    "citation": "Les images sont des fenêtres, mais parfois ce sont des murs.",
-    "citation_auteur": "Vik Muniz",
-    "bibliographie": "Georges Didi-Huberman, 'Ce que nous voyons, ce qui nous regarde'",
-    "problematique_concours": "Dans quelle mesure la photographie numérique permet-elle de réhabiliter le rebut en tant que matériau artistique plastique ?",
+    "description_plastique": "Ralenti extrême (slow motion) qui transforme les expressions faciales en paysages de distorsion, éclairage dramatique rappelant la peinture caravagesque.",
+    "description_semantique": "L'écart temporel agit comme une loupe expressive, révélant la transition invisible entre les émotions. La vidéo devient une peinture vivante et réflexive.",
+    "citation": "Le ralentissement permet au spectateur de pénétrer l'espace entre deux émotions.",
+    "citation_auteur": "Bill Viola",
+    "bibliographie": "Hubert Damisch, L'origine de la perspective",
+    "problematique_concours": "La technologie numérique au service de la distorsion expressive : vers une nouvelle mimèsis ?",
     "_custom": true,
     "_edited": true
   }
